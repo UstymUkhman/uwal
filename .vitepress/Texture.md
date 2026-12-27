@@ -33,6 +33,13 @@ Utility class to create and manage textures and samplers. Upon instantiation, it
 
 Optional `Renderer` instance required in some methods.
 
+#### Param
+
+**Device**
+
+Optional [Device](./Device) class to extract the
+[GPUDevice](https://www.w3.org/TR/webgpu/#gpudevice) from. Required when this class is imported from `"uwal/utils"`.
+
 #### Example
 
 ```ts
