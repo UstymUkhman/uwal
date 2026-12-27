@@ -7,6 +7,8 @@ export { ComputePipelineInstance as ComputePipeline } from "./types/pipelines/Co
 export { RenderPipelineInstance as RenderPipeline } from "./types/pipelines/RenderPipeline";
 export { AmbientLight, DirectionalLight, PointLight, SpotLight } from "./types/lights";
 export { FlatMaterial, MatcapMaterial, WireframeMaterial } from "./types/materials";
+export { default as ComputeStage } from "./types/stages/ComputeStage";
+export { default as RenderStage } from "./types/stages/RenderStage";
 export { Color, Texture, MathUtils } from "./types/utils/main";
 export { default as MSDFText } from "./types/text";
 export * as Shaders from "./types/shaders";
