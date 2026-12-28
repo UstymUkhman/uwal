@@ -14,5 +14,9 @@
     {
         "name": "Pong Game",
         "slug": "pong-game"
+    },
+    {
+        "name": "Box2D-Lite",
+        "slug": "box2d-lite"
     }
 ]
