@@ -141,7 +141,7 @@ async function runExample()
         runningType = "example";
         resizeCurrent = resize;
         examples.add(example);
-        resize?.(canvasWidth);
+        resize(canvasWidth);
     }
 };
 
